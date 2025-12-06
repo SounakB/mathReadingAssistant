@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+sympy
+latex2sympy2
+# optional for real OCR:
+# requests
+pix2tex @ git+https://github.com/lukas-blecher/LaTeX-OCR.git
